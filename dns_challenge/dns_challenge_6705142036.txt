@@ -1,0 +1,23 @@
+===BEGIN DNS CHALLENGE SUBMISSION===
+student_id: 6705142036
+assigned_zone: lumen.lab
+timestamp: 2026-12-27T16:15:50Z
+---[zone file: /etc/bind/db.lumen.lab]---
+$TTL 3600
+@ IN SOA ns1.lumen.lab. hostmaster.lumen.lab. (
+  2026122701 3600 900 604800 300 )
+@     IN NS ns1.lumen.lab.
+ns1   IN A  192.168.150.1
+www   IN A  192.168.150.23
+mail  IN A  192.168.150.78
+api   IN A  192.168.150.112
+---[named-checkzone]---
+zone lumen.lab/IN: loaded serial 2026122701
+OK
+---[dig @127.0.0.1 www.lumen.lab]---
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 48010
+;; flags: qr aa rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+; EDNS: version: 0, flags:; udp: 1232
+;www.lumen.lab.                 IN      A
+www.lumen.lab.          3600    IN      A       192.168.150.23
+===END DNS CHALLENGE SUBMISSION===
