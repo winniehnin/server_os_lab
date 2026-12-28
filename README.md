@@ -11,3 +11,9 @@
 | Lab 11 — Reading and reasoning about cron | Submission | [Open PDF](lab11/Lab11_Cron_6705142036.pdf) |
 | Lab 12 — Exploring systemd services | Resubmission | [Open PDF](lab12/Lab12_systemd_Resubmission_6705142036.pdf) |
 | Lab 13 — Firewall and server security | Submission | [Open PDF](lab13/Lab13_Firewall_6705142036.pdf) |
+
+## Previously submitted
+
+For reference only. No regrading requested.
+
+- **NFS File Sharing Deployment** — Handwritten assignment submitted on paper in class.
