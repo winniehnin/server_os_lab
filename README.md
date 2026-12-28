@@ -17,7 +17,3 @@
 For reference only. No regrading requested.
 
 - **NFS File Sharing Deployment** — Handwritten assignment submitted on paper in class.
-
-## Automated Software Testing (192-211)
-
-[Understanding Mock Objects (PDF)](lab_mock_objects/Lab_Mock_Objects_Hnin_Ei_Ei_Win_6705142036.pdf) covers six Python exercises using `Mock`, `return_value` and `side_effect` to test fixed responses, exceptions and changing results.
